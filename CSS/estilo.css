@@ -1,0 +1,44 @@
+header {
+    background-color: yellow;
+    color: white;
+    padding: 15px;
+    /*Activamosflexbox*/
+    display: flex;
+    /*centrado vertical*/
+    align-items: center;
+    /*distribucion horizontal*/
+    justify-content: space-between;
+}
+
+main {
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.texto-lista {
+    color: rgb(246, 246, 252);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+.texto-lista:hover {
+    color: blue;
+    font-size: 17px;
+}
+
+section{
+    background-color: rgb(243, 247, 8);
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 10px; /*borde redondeado*/
+}
+#estadio {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    
+}
+.imagen-bombonera{ 
+    width: 40%;
+}
+footer{
+    background-color: rgb(224, 221, 11);
+}
